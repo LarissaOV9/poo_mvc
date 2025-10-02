@@ -1,0 +1,18 @@
+﻿@using poo_mvc.Models;
+@{
+    ViewData["Title"] = "Atividade005";
+
+	Professor professor = new Professor();
+	professor.nome = "Carlos";
+	professor.especialidade = "Matemática";
+	
+	Disciplina disciplina = new Disciplina();
+	disciplina.nomeDisciplina = "Cálculo";
+	disciplina.professor = professor;
+}
+
+<h1>Atividade005</h1>
+
+<p>Nome: @professor.nome </p>
+<p>Especialidade: @professor.especialidade </p>
+

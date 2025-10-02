@@ -1,0 +1,23 @@
+﻿
+@{
+	ViewData["Title"] = "Atividade000";
+
+	int op = 1;
+	string nome1 = "José";
+	string nome2 = "Maria";
+}
+
+<h1>Atividade000</h1>
+
+@if (op == 1)
+{
+	<p>Nome 1: @nome1 </p>
+}
+else if (op == 2)
+{
+	<p>Nome 2: @nome2</p>
+}
+else
+{
+	<p>Nome não encontrado</p>
+}

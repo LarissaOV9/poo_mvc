@@ -1,0 +1,16 @@
+﻿@using poo_mvc.Models;
+@{
+    ViewData["Title"] = "Atividade002";
+
+	Carro carro = new Carro();
+	carro.modelo = "Toyota";
+	carro.anoFabricacao = 2020;
+	carro.preco = 75000.00;
+}
+
+<h1>Atividade002</h1>
+
+<p>Marca: @carro.modelo </p>
+<p>Ano de Fabricação: @carro.anoFabricacao </p>
+<p>Preço: R$ @carro.preco </p>
+

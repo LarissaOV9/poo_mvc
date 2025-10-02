@@ -1,0 +1,21 @@
+﻿
+@{
+    ViewData["Title"] = "Atividade006";
+
+	Medico medico = new Medico();
+	medico.nome = "Mariana";
+	medico.especialidade = "Cardiologia";
+
+	Paciente paciente = new Paciente();
+	paciente.nome = "João";
+	paciente.medico = medico;
+}
+
+<h1>Atividade006</h1>
+
+<p>Nome do médico: @medico.nome </p>
+<p>Especialidade: @medico.especialidade </p>
+<p>Paciente: @paciente.nome </p>
+<p>Médico do Paciente: @paciente.medico.nome </p>
+
+
